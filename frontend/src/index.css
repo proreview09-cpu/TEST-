@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #4F46E5;
+    --primary-dark: #4338CA;
+    --accent: #6D5DE5;
+    --teal: #0D9488;
+    --gradient-from: #4F46E5;
+    --gradient-via: #6D5DE5;
+    --gradient-to: #0D9488;
+  }
+
+  html {
+    font-family: 'Urbanist', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #F9FAFB;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-brand {
+    background: linear-gradient(135deg, var(--gradient-from), var(--gradient-via), var(--gradient-to));
+  }
+
+  .text-primary {
+    color: var(--primary);
+  }
+
+  .bg-primary {
+    background-color: var(--primary);
+  }
+
+  .bg-primary-hover {
+    background-color: var(--primary-dark);
+  }
+
+  .border-primary {
+    border-color: var(--primary);
+  }
+
+  .focus-ring-primary {
+    --tw-ring-color: var(--primary);
+    --tw-ring-offset-width: 2px;
+  }
+
+  .toast-success {
+    background: linear-gradient(135deg, #10B981, #059669);
+    color: white;
+  }
+
+  .toast-error {
+    background: linear-gradient(135deg, #EF4444, #DC2626);
+    color: white;
+  }
+
+  .toast-loading {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+  }
+}

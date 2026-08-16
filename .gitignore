@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+vite-dev.log
+vite.log
+server_live.log
+server_live.err
+vite.err
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NOTE: .env is intentionally committed per project requirement.
